@@ -1,0 +1,4 @@
+datasets/MNIST
+datasets/mnist_extractions
+datasets/imagenette2
+datasets/imagenette2.tgz

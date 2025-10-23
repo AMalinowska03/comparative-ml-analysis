@@ -1,0 +1,5 @@
+True label: setosa,p1 (Pred label: setosa),p2 (Pred label: setosa),p3 (Pred label: setosa),p4 (Pred label: setosa),p5 (Pred label: setosa),Average
+Feature 1,0.15996,0.52548,1.21592,0.39860,1.07957,0.67591
+Feature 2,1.50762,0.84401,-0.14951,1.04295,0.10912,0.67084
+Feature 3,1.32241,1.38737,1.49996,1.49514,1.44494,1.42996
+Feature 4,0.97434,0.91927,1.13249,1.06595,1.12292,1.04299

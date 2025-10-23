@@ -1,0 +1,5 @@
+True label: virginica,p1 (Pred label: virginica),p2 (Pred label: virginica),p3 (Pred label: virginica),p4 (Pred label: virginica),p5 (Pred label: virginica),Average
+Feature 1,0.91796,0.61361,0.40977,0.39061,0.35006,0.53640
+Feature 2,0.47908,-0.05288,-0.18580,0.07033,0.27101,0.11635
+Feature 3,1.70755,0.81852,0.80356,1.16167,1.07535,1.11333
+Feature 4,2.31104,2.26315,1.63552,2.10535,2.10303,2.08362

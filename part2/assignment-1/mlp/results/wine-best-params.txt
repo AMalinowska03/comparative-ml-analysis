@@ -1,0 +1,1 @@
+hidden_size: 53, lr: 0.050942583568206516, n_epochs: 24, acc: 1.0

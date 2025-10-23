@@ -1,0 +1,5 @@
+True label: versicolor,p1 (Pred label: versicolor),p2 (Pred label: versicolor),p3 (Pred label: versicolor),p4 (Pred label: versicolor),p5 (Pred label: versicolor),Average
+Feature 1,0.05100,0.00747,0.23631,-0.08387,0.00000,0.04218
+Feature 2,0.27150,0.15633,0.25165,0.23173,0.95596,0.37343
+Feature 3,-0.05558,-0.00464,-0.03519,0.00000,-0.02128,-0.02334
+Feature 4,0.00000,-0.07535,-0.00864,0.00000,-0.07814,-0.03243
